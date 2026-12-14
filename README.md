@@ -2,7 +2,20 @@
 
 在一处维护域名列表，Clash Verge Rev 和 Shadowrocket 从 `stable` 拉取各自的规则。订阅、节点、策略组和备份留在设备上。仅使用规则时，无需安装 Git、Python 或额外的同步程序。
 
-## 从另一台电脑继续
+## 常用任务快捷入口
+
+在 GitHub 打开下方任务，点击代码块右上角的复制按钮，再粘贴到 Codex。首次部署时可以直接打开一个空的本地项目。新增规则和发布版本需要先填写代码块中的【】。
+
+| 复制提示词 | 使用场景 |
+| --- | --- |
+| [Windows 11 首次部署](prompts/windows.md) | 在本机接入 Clash Verge Rev，空项目也可使用 |
+| [Mac 首次部署](prompts/macos.md) | 在本机接入 Clash Verge Rev，空项目也可使用 |
+| [新电脑接续项目](prompts/handoff.md) | 只准备工作区，不改代理配置 |
+| [新增代理规则](prompts/add-rule.md) | 粘贴后填写目标，仅准备候选变更 |
+| [检查同步状态](prompts/check-sync.md) | 只读诊断，不主动刷新 |
+| [发布新版本](prompts/release.md) | 粘贴后填写候选和版本，发送即授权发布指定变更 |
+
+## 手动克隆项目
 
 在 GitHub 的 **Code** 菜单复制本仓库的 HTTPS 克隆地址。Windows 在项目父目录打开 PowerShell，安装 Git 后执行以下命令。使用 LF 换行以便按字节校验生成文件。
 
@@ -13,9 +26,7 @@ cd clash-verge-rules
 git status -sb
 ```
 
-已有本地副本时，按[日常维护](docs/maintenance.md)同步。用 Codex 打开包含 [AGENTS.md](AGENTS.md) 的仓库根目录，然后发送以下任务。
-
-> 请先阅读 AGENTS.md 和 docs/deployment/Windows.md，确认当前设备和正式分支。仅在这台 Windows 电脑上部署规则。先备份并检查原有例外，冲突时报告差异。完成手动刷新、摘要核对和真实分流测试，失败恢复备份。把结果留在仓库外，不修改中央规则。
+已有本地副本时，按[日常维护](docs/maintenance.md)同步。用 Codex 打开包含 [AGENTS.md](AGENTS.md) 的仓库根目录。
 
 ## 按任务查阅
 
