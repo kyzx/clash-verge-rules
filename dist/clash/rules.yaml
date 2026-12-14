@@ -1,0 +1,5 @@
+prepend:
+  - RULE-SET,central-v1,LOCAL_GROUP
+  - MATCH,DIRECT
+append: []
+delete: []

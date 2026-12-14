@@ -1,0 +1,9 @@
+rule-providers:
+  central-v1:
+    type: http
+    behavior: classical
+    format: text
+    interval: 86400
+    path: ./rules/central-v1.list
+    proxy: "LOCAL_GROUP"
+    url: https://raw.githubusercontent.com/kyzx/clash-verge-rules/stable/dist/clash/proxy.list
