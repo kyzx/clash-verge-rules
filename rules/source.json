@@ -54,5 +54,6 @@
   {"type": "DOMAIN-SUFFIX", "value": "redditstatic.com", "options": [], "policy": "PROXY", "platform": "all"},
   {"type": "DOMAIN-SUFFIX", "value": "redditmedia.com", "options": [], "policy": "PROXY", "platform": "all"},
   {"type": "DOMAIN-SUFFIX", "value": "t66y.com", "options": [], "policy": "PROXY", "platform": "all"},
+  {"type": "DOMAIN-SUFFIX", "value": "comicores.cc", "options": [], "policy": "PROXY", "platform": "all"},
   {"type": "MATCH", "value": "", "options": [], "policy": "DIRECT", "platform": "all"}
 ]
